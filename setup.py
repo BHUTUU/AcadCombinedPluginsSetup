@@ -36,7 +36,6 @@ DLLS = {
     "https://github.com/BHUTUU/acadlinetype/raw/refs/heads/main/AcadLineTypeSolution/compiled_dll_for_direct_users/AcadLineTypeSolution.dll",
 }
 
-
 PACKAGE_XML = """<?xml version="1.0" encoding="utf-8"?>
 <ApplicationPackage
     SchemaVersion="1.0"
@@ -51,13 +50,6 @@ PACKAGE_XML = """<?xml version="1.0" encoding="utf-8"?>
         Url="https://github.com/BHUTUU"/>
 
     <Components>
-
-        <RuntimeRequirements
-            OS="Win64"
-            Platform="AutoCAD*|C3D*"
-            SeriesMin="R24.2"
-            SeriesMax="R25.2"/>
-
 """
 
 for dll in DLLS:
@@ -66,16 +58,22 @@ for dll in DLLS:
             AppName="{dll[:-4]}"
             ModuleName="./Contents/{dll}"
             AppType=".Net"
-            LoadOnAutoCADStartup="True"/>
+            LoadOnAutoCADStartup="true">
+
+            <RuntimeRequirements
+                OS="Win64"
+                Platform="AutoCAD*|C3D*"
+                SeriesMin="R24.2"
+                SeriesMax="R25.2"/>
+
+        </ComponentEntry>
 """
 
 PACKAGE_XML += """
-
     </Components>
 
 </ApplicationPackage>
 """
-
 
 def download(url, file):
     try:
