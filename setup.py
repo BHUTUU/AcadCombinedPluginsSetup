@@ -63,7 +63,7 @@ for dll in DLLS:
             <RuntimeRequirements
                 OS="Win64"
                 Platform="AutoCAD*|C3D*"
-                SeriesMin="R24.2"
+                SeriesMin="R25.2"
                 SeriesMax="R25.2"/>
 
         </ComponentEntry>
