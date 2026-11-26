@@ -14,7 +14,7 @@ CONTENTS_FOLDER = PLUGIN_FOLDER / "Contents"
 
 DLLS = {
     "PLBORDER.dll":
-    "https://github.com/BHUTUU/PLBORDER/raw/refs/heads/main/bin/x64/Debug/net8.0-windows/PLBORDER.dll",
+    "https://github.com/BHUTUU/PLBORDER/raw/refs/heads/main/bin/x64/Debug/net10.0-windows/PLBORDER.dll",
 
     "FixPlOverlap.dll":
     "https://github.com/BHUTUU/FixPlOverlap/raw/refs/heads/main/bin/x64/Debug/net8.0-windows/FixPlOverlap.dll",
